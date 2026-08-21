@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yiamas — Video Editing, Videography, Graphic Design &amp; Motion Design</title>
+<meta name="description" content="Yiamas is Alex Bowditch, a multi-skilled producer and capture artist working across video editing, graphic design, videography and motion design. Based in Essex, United Kingdom.">
+<meta property="og:title" content="Yiamas — Content, from idea to export.">
+<meta property="og:description" content="Video editing, videography, graphic design and motion design — often all four on the same project.">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Yiamas, back to top">
+      <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      <span>YIAMAS</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#work">WORK</a>
+      <a href="#services">SERVICES</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <a class="say-hi" href="#contact">
+      <span>SAY HI</span>
+      <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <a href="#work">WORK</a>
+    <a href="#services">SERVICES</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+    <a class="say-hi" href="#contact"><span>SAY HI</span></a>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+
+  <!-- To put a looping animation here later, see "Swapping in an animated
+       logo" in README.md — the markup and CSS are both written out for you. -->
+  <div class="hero-media">
+    <img class="hero-logo" src="assets/logo.svg" alt="Yiamas" width="1594" height="524">
+  </div>
+
+  <p class="hero-disciplines">
+    <span>VIDEO EDITING</span>
+    <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+    <span>VIDEOGRAPHY</span>
+    <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+    <span>GRAPHIC DESIGN</span>
+    <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+    <span>MOTION DESIGN</span>
+  </p>
+
+  <div class="clients">
+    <p class="clients-label">Work delivered for</p>
+    <div class="marquee marquee--clients" data-marquee>
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <img src="assets/clients/client-05.png" alt="SECTR Sports Management">
+          <img src="assets/clients/client-00.png" alt="BLAST.tv">
+          <img src="assets/clients/client-01.png" alt="TSM">
+          <img src="assets/clients/client-02.png" alt="Team Vitality">
+          <img src="assets/clients/client-03.png" alt="Guild Esports">
+          <img src="assets/clients/client-04.png" alt="Esports Insider">
+          <img src="assets/clients/client-06.png" alt="Pizza Hut">
+          <img src="assets/clients/client-07.png" alt="LG UltraGear">
+          <img src="assets/clients/client-08.png" alt="Samsung">
+          <img src="assets/clients/client-09.png" alt="KFC">
+          <img src="assets/clients/client-10.png" alt="JBL">
+          <img src="assets/clients/client-11.png" alt="Coca-Cola">
+          <img src="assets/clients/client-12.png" alt="Face Performance">
+          <img src="assets/clients/client-13.png" alt="Kokoro">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#services">
+    <span>SCROLL</span>
+    <span class="scroll-dot" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 3v15m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>
+    </span>
+  </a>
+</section>
+
+<!-- ============ MARQUEE 1 ============ -->
+<div class="marquee marquee--band" data-marquee data-direction="left" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-group">
+      <span>YIAMAS</span><svg class="spark" viewBox="0 0 24 24"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      <span>VIDEO EDITING</span><svg class="spark" viewBox="0 0 24 24"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      <span>GRAPHIC DESIGN</span><svg class="spark" viewBox="0 0 24 24"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      <span>VIDEOGRAPHY</span><svg class="spark" viewBox="0 0 24 24"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      <span>MOTION DESIGN</span><svg class="spark" viewBox="0 0 24 24"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="wrap">
+    <p class="eyebrow">
+      <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      WHAT I DO
+    </p>
+    <h2 class="display">Build to hold attention,<br>not just fill a frame.</h2>
+    <p class="lede">Editing, design, camera and motion — because doing just one felt like leaving something on the table.</p>
+
+    <div class="service-grid">
+      <article class="service-card">
+        <p class="tag">[ Edit ]</p>
+        <h3>Video Editing</h3>
+        <p>Turning raw footage into something that actually moves people — pacing, sound and story, cut tight.</p>
+        <svg class="spark card-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      </article>
+      <article class="service-card">
+        <p class="tag">[ Design ]</p>
+        <h3>Graphic Design</h3>
+        <p>Logos, decks and identity systems built to hold up at billboard size and thumbnail size alike.</p>
+        <svg class="spark card-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      </article>
+      <article class="service-card">
+        <p class="tag">[ Shoot ]</p>
+        <h3>Videography</h3>
+        <p>Behind the camera for brands, artists and events — framing it right the first time, every time.</p>
+        <svg class="spark card-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      </article>
+      <article class="service-card">
+        <p class="tag">[ Motion ]</p>
+        <h3>Motion Design</h3>
+        <p>Type and graphics that move with intent — animation with a pulse, not just a fade.</p>
+        <svg class="spark card-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE 2 ============ -->
+<div class="marquee marquee--band" data-marquee data-direction="right" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-group">
+      <span>SELECTED WORK</span><svg class="spark" viewBox="0 0 24 24"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      <span>SELECTED WORK</span><svg class="spark" viewBox="0 0 24 24"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      <span>SELECTED WORK</span><svg class="spark" viewBox="0 0 24 24"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      <span>SELECTED WORK</span><svg class="spark" viewBox="0 0 24 24"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+    </div>
+  </div>
+</div>
+
+<!-- ============ WORK ============ -->
+<!--
+  TO ADD OR EDIT A PROJECT:
+  Copy one <a class="project"> block. Change three things:
+    1. href          — where the card links to
+    2. <img src>     — put your image in assets/work/ and point at it
+    3. the category + title text
+  Delete a block to remove a project. The grid re-flows on its own.
+-->
+<section class="section" id="work">
+  <div class="wrap">
+    <p class="eyebrow">
+      <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      SELECTED WORK
+    </p>
+    <h2 class="display">Proof, not promises.</h2>
+    <p class="lede">A handful of projects that pulled real attention — millions of views between them.</p>
+
+    <div class="work-grid">
+      <a class="project" href="#">
+        <img alt="">
+        <div class="project-meta"><p class="cat">VIDEO EDIT</p><p class="title">Project Title 01</p></div>
+      </a>
+      <a class="project" href="#">
+        <img alt="">
+        <div class="project-meta"><p class="cat">BRAND IDENTITY</p><p class="title">Project Title 02</p></div>
+      </a>
+      <a class="project" href="#">
+        <img alt="">
+        <div class="project-meta"><p class="cat">MOTION DESIGN</p><p class="title">Project Title 03</p></div>
+      </a>
+      <a class="project" href="#">
+        <img alt="">
+        <div class="project-meta"><p class="cat">VIDEOGRAPHY</p><p class="title">Project Title 04</p></div>
+      </a>
+      <a class="project" href="#">
+        <img alt="">
+        <div class="project-meta"><p class="cat">VIDEO EDIT</p><p class="title">Project Title 05</p></div>
+      </a>
+      <a class="project" href="#">
+        <img alt="">
+        <div class="project-meta"><p class="cat">GRAPHIC DESIGN</p><p class="title">Project Title 06</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section section--dark" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="eyebrow">
+        <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+        ABOUT YIAMAS
+      </p>
+      <h2 class="display">Content, from idea to export.</h2>
+      <p class="about-body">Yiamas works across video editing, graphic design, videography and motion design — often all four on the same project. Recent work spans esports arenas, live broadcasts, racetracks, podcasts &amp; webinars globally. One eye, four crafts, built to make content people actually stop for — work that's pulled in tens of millions of views across YouTube, Shorts, TikTok and Reels.</p>
+    </div>
+
+    <dl class="spec">
+      <div><dt>NAME</dt><dd>Alex</dd></div>
+      <div><dt>ROLE</dt><dd>Multi-Skilled Producer · Capture Artist</dd></div>
+      <div><dt>TOOLS</dt><dd>Premiere · AE · Photoshop · Illustrator</dd></div>
+      <div><dt>BASED</dt><dd>Essex, United Kingdom</dd></div>
+      <div><dt>STATUS</dt><dd>Open for projects</dd></div>
+      <div><dt>EXPERIENCE</dt><dd>6+ Years</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section--contact" id="contact">
+  <div class="wrap contact-inner">
+    <p class="eyebrow eyebrow--center">
+      <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      GET IN TOUCH
+    </p>
+    <h2 class="display display--contact">Let’s make<br>something<span class="dot">.</span></h2>
+    <p class="lede lede--center">Got a project in mind? Tell me what you're making<br>and I'll get back to you within a couple of days.</p>
+
+    <a class="email-btn" href="mailto:hello@yiamas.co.uk">
+      <span>hello@yiamas.co.uk</span>
+      <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+    </a>
+
+    <nav class="socials" aria-label="Social links">
+      <a href="https://www.behance.net/YIAMAS" target="_blank" rel="noopener">BEHANCE</a>
+      <a href="https://x.com/YIAMAS_" target="_blank" rel="noopener">TWITTER</a>
+      <a href="https://www.linkedin.com/in/alexbowditch/" target="_blank" rel="noopener">LINKEDIN</a>
+    </nav>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="brand brand--footer" href="#top">
+      <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13.4 10.6 24 12Q13.4 13.4 12 24Q10.6 13.4 0 12Q10.6 10.6 12 0Z"/></svg>
+      <span>YIAMAS</span>
+    </a>
+    <p class="copyright">© 2026 Yiamas. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
