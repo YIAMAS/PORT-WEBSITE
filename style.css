@@ -32,7 +32,7 @@
   --gutter: 3.125rem;      /* 50px at design scale */
   --header-h: 5.5rem;      /* 88px, trimmed down from the PSD's 115px */
   --header-h-scrolled: 4.375rem;
-  --maxw: 120rem;          /* 1920px, giving the PSD's 1820px of content */
+  --maxw: 106.25rem;       /* 1700px, giving 1600px of content — inset from the PSD's 1820px */
 }
 
 /* Everything is sized in rem against a root that scales with the
@@ -68,17 +68,17 @@ a{ color:inherit; text-decoration:none; }
 .display{
   font-family:'Anton',Impact,sans-serif;
   font-weight:400;
-  font-size:4.5625rem;          /* 73px */
+  font-size:4rem;                /* 64px */
   line-height:0.98;
   letter-spacing:-0.005em;
-  margin:1.875rem 0 0;
+  margin:1.65rem 0 0;
   text-wrap:balance;
 }
 
 .eyebrow{
   display:flex; align-items:center; gap:0.55rem;
   font-family:'Space Mono',monospace;
-  font-size:0.84375rem;          /* 13.5px */
+  font-size:0.7425rem;           /* 11.9px */
   letter-spacing:0.16em;
   color:var(--pink);
   margin:0;
@@ -86,10 +86,10 @@ a{ color:inherit; text-decoration:none; }
 .eyebrow--center{ justify-content:center; }
 
 .lede{
-  font-size:1.46875rem;          /* 23.5px */
-  line-height:1.4;
+  font-size:1.29rem;             /* 20.6px */
+  line-height:1.45;
   color:var(--grey);
-  margin:2.375rem 0 0;
+  margin:2.09rem 0 0;
 }
 .lede--center{ text-align:center; }
 
@@ -276,23 +276,23 @@ a{ color:inherit; text-decoration:none; }
 /* =========================================================
    SECTIONS
    ========================================================= */
-.section{ padding:4rem 0 7.5rem; scroll-margin-top:var(--header-h); }
+.section{ padding:4rem 0 6.6rem; scroll-margin-top:var(--header-h); }
 .section--dark{ background:var(--ink); color:var(--cream); padding:4.5rem 0; }
 .section--dark .display{ color:var(--cream); }
 .section--contact{ padding:5.875rem 0 5rem; }
 
 /* ---------- services ---------- */
 .service-grid{
-  margin-top:4rem;
+  margin-top:3.5rem;
   display:grid; grid-template-columns:repeat(4,1fr);
   border:1px solid var(--grey-mid);
 }
 .service-card{
   position:relative;
   background:var(--white);
-  padding:3.7rem 2.4rem 3.2rem;
+  padding:3.25rem 2.1rem 2.8rem;
   border-right:1px solid var(--grey-mid);
-  min-height:27.4rem;
+  min-height:24.1rem;
   display:flex; flex-direction:column;
   transition:background .3s ease;
 }
@@ -301,36 +301,36 @@ a{ color:inherit; text-decoration:none; }
 .service-card::after{
   content:'';
   position:absolute; top:0; right:0;
-  width:3.6rem; height:3rem;
+  width:3.17rem; height:2.64rem;
   background:linear-gradient(to bottom left,var(--grey-mid) 50%,transparent 50%);
 }
 .service-card .tag{
   align-self:flex-start;
   font-family:'Space Mono',monospace;
-  font-size:0.825rem; letter-spacing:0.16em; color:var(--pink);
+  font-size:0.726rem; letter-spacing:0.16em; color:var(--pink);
   border:1px solid var(--pink);
   padding:0.45rem 1.25rem;
   margin:0;
 }
 .service-card h3{
   font-family:'Anton',Impact,sans-serif; font-weight:400;
-  font-size:3.21875rem;          /* 51.5px */
+  font-size:2.83rem;             /* 45px */
   line-height:1; margin:2.3rem 0 0;
 }
 .service-card p:not(.tag){
-  font-size:1.5rem; line-height:1.34;
+  font-size:1.32rem; line-height:1.4;
   color:var(--grey-mid);
-  margin:1.5rem 0 0;
-  max-width:20rem;             /* matches the PSD's text frame, so lines break the same */
+  margin:1.32rem 0 0;
+  max-width:17.6rem;             /* matches the PSD's text frame, so lines break the same */
 }
-.card-spark{ margin-top:auto; width:1.6rem; height:1.6rem; }
+.card-spark{ margin-top:auto; width:1.4rem; height:1.4rem; }
 
 /* ---------- work ---------- */
 .work-grid{
-  margin-top:6.9rem;
+  margin-top:6.07rem;
   display:grid;
   grid-template-columns:repeat(6,1fr);
-  gap:2.9rem;
+  gap:2.55rem;
 }
 .project{
   position:relative;
@@ -338,7 +338,7 @@ a{ color:inherit; text-decoration:none; }
   background:linear-gradient(180deg,var(--white) 0%,var(--white) 58%,#BDBDBD 100%);
   border:1px solid var(--grey-mid);
   overflow:hidden;
-  clip-path:polygon(0 0, calc(100% - 2.4rem) 0, 100% 2.4rem, 100% 100%, 0 100%);
+  clip-path:polygon(0 0, calc(100% - 2.11rem) 0, 100% 2.11rem, 100% 100%, 0 100%);
   display:block;
   transition:transform .35s cubic-bezier(.2,.7,.3,1);
 }
@@ -353,16 +353,16 @@ a{ color:inherit; text-decoration:none; }
   pointer-events:none;
 }
 .project-meta{
-  position:absolute; left:1.05rem; right:1.05rem; bottom:1.05rem;
+  position:absolute; left:0.92rem; right:0.92rem; bottom:0.92rem;
   z-index:2;
 }
 .project-meta .cat{
   font-family:'Space Mono',monospace;
-  font-size:0.83125rem; letter-spacing:0.16em; color:var(--pink);
+  font-size:0.73rem; letter-spacing:0.16em; color:var(--pink);
   margin:0 0 0.35rem;
 }
 .project-meta .title{
-  font-weight:700; font-size:1.46875rem; color:var(--white); margin:0;
+  font-weight:700; font-size:1.29rem; color:var(--white); margin:0;
 }
 .project:hover{ transform:translateY(-8px); }
 .project:hover img{ transform:scale(1.05); }
@@ -370,25 +370,25 @@ a{ color:inherit; text-decoration:none; }
 /* ---------- about ---------- */
 .about-grid{
   display:grid; grid-template-columns:1fr 1fr;
-  gap:8.9rem; align-items:center;
+  gap:7.8rem; align-items:center;
 }
 .about-body{
-  font-size:1.5rem; line-height:1.45;
-  color:var(--cream); margin:2.375rem 0 0;
+  font-size:1.32rem; line-height:1.5;
+  color:var(--cream); margin:2.09rem 0 0;
 }
 .spec{
-  margin:0; padding:1.55rem 1.9rem;
+  margin:0; padding:1.36rem 1.67rem;
   border:1px solid var(--rule-dark);
 }
 .spec > div{
   display:flex; align-items:baseline; justify-content:space-between;
-  gap:2rem; padding:1.15rem 0;
+  gap:2rem; padding:1.01rem 0;
   border-bottom:1px dashed var(--rule-dark);
 }
 .spec > div:last-child{ border-bottom:0; }
 .spec dt,.spec dd{
   font-family:'Space Mono',monospace;
-  font-size:0.84375rem; letter-spacing:0.16em; margin:0;
+  font-size:0.7425rem; letter-spacing:0.16em; margin:0;
 }
 .spec dt{ color:var(--pink); }
 .spec dd{ color:var(--cream); text-align:right; }
@@ -400,11 +400,11 @@ a{ color:inherit; text-decoration:none; }
 
 .email-btn{
   display:inline-flex; align-items:center; gap:0.65rem;
-  margin-top:3.1rem;
+  margin-top:2.73rem;
   background:var(--black); color:var(--cream);
   font-family:'Space Mono',monospace;
-  font-size:1.0625rem; letter-spacing:0.16em;
-  padding:1.1rem 1.7rem;
+  font-size:0.935rem; letter-spacing:0.16em;
+  padding:0.97rem 1.5rem;
   transition:background .28s ease, transform .28s ease;
 }
 .email-btn .spark{ fill:var(--cream); transition:fill .28s ease; }
@@ -412,13 +412,13 @@ a{ color:inherit; text-decoration:none; }
 .email-btn:hover .spark{ fill:var(--white); }
 
 .socials{
-  display:flex; justify-content:center; gap:2.3rem;
-  margin-top:2.9rem;
+  display:flex; justify-content:center; gap:2.02rem;
+  margin-top:2.55rem;
 }
 .socials a{
   position:relative;
   font-family:'Space Mono',monospace;
-  font-size:1.0625rem; letter-spacing:0.16em; color:var(--grey-soft);
+  font-size:0.935rem; letter-spacing:0.16em; color:var(--grey-soft);
   padding-bottom:0.5rem;
   transition:color .25s ease;
 }
@@ -434,11 +434,11 @@ a{ color:inherit; text-decoration:none; }
 /* ---------- footer ---------- */
 .site-footer{ border-top:2px solid var(--rule); padding:2.3rem 0; }
 .footer-inner{ display:flex; align-items:center; justify-content:space-between; gap:1.5rem; }
-.brand--footer{ color:var(--grey-soft); font-size:1.140625rem; }
+.brand--footer{ color:var(--grey-soft); font-size:1rem; }
 .brand--footer .spark{ width:0.95rem; height:0.95rem; }
 .copyright{
   font-family:'Space Mono',monospace; font-weight:700;
-  font-size:0.825rem; letter-spacing:0.16em;
+  font-size:0.726rem; letter-spacing:0.16em;
   color:var(--grey-soft); margin:0;
 }
 
