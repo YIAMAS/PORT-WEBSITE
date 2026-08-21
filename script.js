@@ -104,3 +104,20 @@ document.querySelectorAll('a[href^="#"]').forEach(function (a) {
     target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
   });
 });
+
+/* 6. HEADER ON SCROLL -----------------------------------------
+   Once the page has moved past a few pixels the bar tightens up
+   and turns semi-transparent, so it takes less off the content. */
+var header = document.querySelector('.site-header');
+
+if (header) {
+  var ticking = false;
+  function syncHeader() {
+    header.classList.toggle('is-scrolled', window.scrollY > 8);
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { window.requestAnimationFrame(syncHeader); ticking = true; }
+  }, { passive: true });
+  syncHeader();
+}

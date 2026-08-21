@@ -1,4 +1,4 @@
-# Yiamas — yiamas.co.uk
+# Yiamas — yiamas.studio
 
 Static site built from `WEBSITE.psd`. No build step, no dependencies. Every file
 here is the file the browser downloads.
@@ -45,16 +45,12 @@ Check it works at that address *before* touching DNS. It removes a variable.
 
 ## Pointing your own domain at it
 
-**1. Buy the domain.** Cloudflare Registrar sells at cost with free WHOIS
-privacy. Namecheap and Porkbun are also fine. Watch the renewal price rather
-than the first-year price — that's where the markup usually hides.
-
-**2. Tell GitHub about it.** Repo **Settings → Pages → Custom domain**, enter
-`yiamas.co.uk`, click Save. This creates a `CNAME` file in your repo. Let it —
+**1. Tell GitHub about it.** Repo **Settings → Pages → Custom domain**, enter
+`yiamas.studio`, click Save. This creates a `CNAME` file in your repo. Let it —
 don't delete it, or the domain unbinds on your next push.
 
-**3. Set the DNS records** at your registrar. For the apex domain
-(`yiamas.co.uk` with no `www`) you need four A records, all with host `@`:
+**2. Set the DNS records** at your registrar. For the apex domain
+(`yiamas.studio` with no `www`) you need four A records, all with host `@`:
 
 ```
 185.199.108.153
@@ -69,7 +65,7 @@ Then one CNAME record so the `www` version works too:
 Host: www    →    <your-username>.github.io
 ```
 
-**4. Wait, then tick the box.** DNS takes anywhere from ten minutes to a few
+**3. Wait, then tick the box.** DNS takes anywhere from ten minutes to a few
 hours. Once GitHub shows a green check next to the domain, tick **Enforce
 HTTPS** on the same Pages settings screen. If the box is greyed out, the
 certificate isn't issued yet — come back later. Don't skip this; without it
@@ -81,14 +77,24 @@ current Pages documentation.
 
 ## Email
 
-`hello@yiamas.co.uk` doesn't exist yet, so the button on the contact section
-currently opens a mail app addressed to nothing useful. Set the mailbox up
-before you share the site around.
+Deliberate mismatch: the site lives at **yiamas.studio**, the contact address is
+**hello@yiamas.co.uk**. Nothing to fix — that's how it's meant to be.
 
-Most registrars sell email forwarding for a few pounds a year, which is plenty
-— mail sent to `hello@yiamas.co.uk` lands in your normal inbox. Cloudflare
-Email Routing does it free. If you want to *send* from that address as well as
-receive, you need a real mailbox (Google Workspace, Fastmail, Migadu).
+Worth knowing that these are two independent things. The A records and CNAME you
+set at Namecheap point `yiamas.studio` at GitHub and have no bearing on mail.
+The mailbox is set up on `yiamas.co.uk`, using MX records at whichever registrar
+holds that domain.
+
+The address needs to actually exist before you share the site around, or the
+contact button opens a mail app addressed to nowhere. Forwarding is the cheap
+route — mail sent to `hello@yiamas.co.uk` lands in your normal inbox, and most
+registrars sell it for a few pounds a year. Cloudflare Email Routing does it
+free. Forwarding only lets you *receive*, so replies come from your personal
+address; to send as `hello@yiamas.co.uk` you need a real mailbox (Fastmail,
+Migadu, Google Workspace).
+
+Keep the `.co.uk` renewing. If it lapses, the contact button on your site breaks
+along with it.
 
 ---
 
@@ -180,6 +186,10 @@ drop them into `assets/clients/` and update the filenames in `index.html`.
 **The sparkle in your SVG is pink.** The PSD export had it black. Pink is what
 came through in `Asset_3.svg`, so that's what's live. Change the `fill` in the
 SVG's `<style>` block if you'd rather have black.
+
+**Renewal.** `.studio` is one of the pricier new gTLDs — expect roughly £25–35
+a year, often after a cheap first year. Turn on auto-renew and make sure the
+card on file doesn't expire. A lapsed domain can be picked up by someone else.
 
 **Editing safely.** Before changing anything, keep a copy of the working
 version. GitHub keeps history for you, but only after you've pushed at least
